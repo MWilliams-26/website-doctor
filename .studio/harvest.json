@@ -1,0 +1,19 @@
+{
+  "ownership": "studio",
+  "reuse": "allowed",
+  "restrictedPaths": [
+    "public",
+    "src/data",
+    "src/assets",
+    "data",
+    "uploads",
+    "exports",
+    "backups",
+    "reports",
+    "screenshots",
+    "credentials",
+    "private",
+    "customers"
+  ],
+  "enabled": true
+}
